@@ -1,0 +1,23 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #111;
+  color: #fff;
+}
+
+button {
+  padding: 15px;
+  margin: 5px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: none;
+}
+
+.primary {
+  background: #28a745;
+  color: white;
+}
+
+.danger {
+  background: #dc3545;
+}
